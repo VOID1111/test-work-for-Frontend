@@ -11,6 +11,14 @@ export {}
 /* prettier-ignore */
 declare module 'vue' {
   export interface GlobalComponents {
+    AddNewTaskForm: typeof import('./src/components/AddNewTaskForm.vue')['default']
+    Delete: typeof import('./src/components/TaskList/delete.vue')['default']
     HelloWorld: typeof import('./src/components/HelloWorld.vue')['default']
+    Item: typeof import('./src/components/TaskList/item.vue')['default']
+    List: typeof import('./src/components/TaskList/list.vue')['default']
+    TaskFilters: typeof import('./src/components/TaskFilters.vue')['default']
+    TaskHistory: typeof import('./src/components/TaskHistory.vue')['default']
+    Tasks: typeof import('./src/components/TaskList/Tasks.vue')['default']
+    TaskStatistics: typeof import('./src/components/TaskStatistics.vue')['default']
   }
 }

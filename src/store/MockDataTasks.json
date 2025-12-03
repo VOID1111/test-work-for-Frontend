@@ -1,0 +1,76 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Разбить монолитный компонент App.vue на мелкие UI-компоненты",
+      "completed": true,
+      "createdAt": "2024-02-01T09:00:00.000Z",
+      "updatedAt": "2024-02-01T09:00:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 2,
+      "title": "Вынести бизнес-логику задач в отдельный стор/composable",
+      "completed": false,
+      "createdAt": "2024-02-01T10:00:00.000Z",
+      "updatedAt": "2024-02-01T10:00:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 3,
+      "title": "Удалить дублирование подсчёта статистики задач и использовать computed",
+      "completed": false,
+      "createdAt": "2024-02-01T11:00:00.000Z",
+      "updatedAt": "2024-02-01T11:00:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 4,
+      "title": "Убрать мёртвый и неиспользуемый код из App.vue",
+      "completed": false,
+      "createdAt": "2024-02-01T12:00:00.000Z",
+      "updatedAt": "2024-02-01T12:00:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 5,
+      "title": "Ввести строгую типизацию Task и отказаться от any[]",
+      "completed": false,
+      "createdAt": "2024-02-01T13:00:00.000Z",
+      "updatedAt": "2024-02-01T13:00:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 6,
+      "title": "Вынести магические числа (таймеры, задержки) в константы/конфиг",
+      "completed": false,
+      "createdAt": "2024-02-01T14:00:00.000Z",
+      "updatedAt": "2024-02-01T14:00:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 7,
+      "title": "Оптимизировать вычисления в шаблоне и избежать деления на ноль",
+      "completed": false,
+      "createdAt": "2024-02-01T15:00:00.000Z",
+      "updatedAt": "2024-02-01T15:00:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 8,
+      "title": "Исправить утечки памяти от setInterval и window.addEventListener",
+      "completed": false,
+      "createdAt": "2024-02-01T16:00:00.000Z",
+      "updatedAt": "2024-02-01T16:00:00.000Z",
+      "completedAt": null
+    },
+    {
+      "id": 9,
+      "title": "Вынести локальные тексты в константы",
+      "completed": false,
+      "createdAt": "2024-02-01T17:00:00.000Z",
+      "updatedAt": "2024-02-01T17:00:00.000Z",
+      "completedAt": null
+    }
+  ]
+}
